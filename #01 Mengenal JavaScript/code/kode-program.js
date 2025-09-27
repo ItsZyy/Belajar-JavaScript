@@ -1,0 +1,1 @@
+alert("Hello ezy ganteng, ini adalah program JS eksternal!");
