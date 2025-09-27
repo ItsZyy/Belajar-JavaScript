@@ -1,0 +1,1 @@
+document.write("javasscript eksternal itu keren!");
