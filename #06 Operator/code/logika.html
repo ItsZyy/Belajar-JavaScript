@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operator Logika</title>
+</head>
+<body>
+    <script>
+        var ana = 25;
+        var anta = 20;
+
+        var benar = ana > anta;
+        var salah = ana < anta;
+
+        // operator AND (&&)
+        var hasil = benar && salah;
+        document.write(`${benar} && ${salah} = ${hasil}<br/>`);
+
+        // operator OR (||)
+        hasil = benar || salah;
+        document.write(`${benar} || ${salah} = ${hasil}<br/>`);
+
+        // operator NOT (!)
+        hasil = !benar;
+        document.write(`!${benar} = ${hasil}<br/>`);
+
+        hasil = !salah;
+        document.write(`!${salah} = ${hasil}<br/>`);
+    </script>
+</body>
+</html>
