@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>if/else/if</title>
+</head>
+<body>
+    <script>
+        var nilai = prompt("input nilai akhir anda:");
+        var grade = "";
+
+        if(nilai >= 90) grade = "A"
+        else if(nilai >= 80) grade = "B"
+        else if(nilai >= 70) grade = "C"
+        else if(nilai >= 60) grade = "D"
+        else if(nilai < 60) grade = "E"
+        else grade = "F";
+
+        document.write(`<h2>grade nda adalah: ${grade}</h2>`);
+    </script>
+</body>
+</html>
