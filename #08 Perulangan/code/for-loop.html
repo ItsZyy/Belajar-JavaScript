@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Perulangan For</title>
+</head>
+<body>
+    <h1>Contoh Perulangan For</h1>
+    <div id="output"></div>
+
+    <script>
+        const outputDiv = document.getElementById('output');
+        outputDiv.innerHTML += "<p>Memulai perulangan for:</p>";
+        for (let i = 1; i <= 5; i++) {
+            outputDiv.innerHTML += "Iterasi ke-" + i + "<br>";
+        }
+        outputDiv.innerHTML += "<p>Perulangan for selesai.</p>";
+    </script>
+</body>
+</html>
