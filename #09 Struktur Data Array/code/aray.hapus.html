@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penghapusan Data Array</title>
+</head>
+<body>
+    <h1>Contoh Penghapusan Data Array</h1>
+    <p id="hasil"></p>
+
+    <script>
+        // Membuat array awal
+        let buah = ["Apel", "Mangga", "Pisang", "Jeruk", "Melon"];
+
+        // Menampilkan array sebelum dihapus
+        document.write("<b>Data sebelum dihapus:</b> " + buah.join(", ") + "<br><br>");
+
+        // Menghapus 1 data dari posisi ke-2 (indeks 1)
+        buah.splice(1, 1); // Menghapus "Mangga"
+
+        // Menampilkan array setelah dihapus
+        document.write("<b>Data setelah dihapus:</b> " + buah.join(", "));
+    </script>
+</body>
+</html>
