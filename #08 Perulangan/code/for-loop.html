@@ -7,15 +7,14 @@
 </head>
 <body>
     <h1>Contoh Perulangan For</h1>
-    <div id="output"></div>
+    <p>Hasil perulangan  di console.</p>
 
     <script>
-        const outputDiv = document.getElementById('output');
-        outputDiv.innerHTML += "<p>Memulai perulangan for:</p>";
+        console.log("Memulai perulangan for:");
         for (let i = 1; i <= 5; i++) {
             outputDiv.innerHTML += "Iterasi ke-" + i + "<br>";
         }
-        outputDiv.innerHTML += "<p>Perulangan for selesai.</p>";
+        console.log("Perulangan for selesai.");
     </script>
 </body>
 </html>
