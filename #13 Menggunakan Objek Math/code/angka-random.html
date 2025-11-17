@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fungsi Math.random()</title>
+</head>
+<body>
+    <h1>Fungsi Math.random()</h1>
+    <p>Open the console to see the output.</p>
+    <script>
+        function getRandomInt(min, max) {
+            min = Math.ceil(min);
+            max = Math.floor(max);
+            return Math.floor(Math.random() * (max - min + 1)) + min;
+        }
+
+        console.log("Angka acak antara 1 dan 10: " + getRandomInt(1, 10));
+    </script>
+</body>
+</html>
